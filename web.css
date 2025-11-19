@@ -1,0 +1,113 @@
+
+
+
+*{
+    font-family: 'ubuntu', sans-serif;
+    padding: 0;
+    MARGIN: 0;
+  
+}
+A{
+    color: white;
+    text-decoration: none;
+}
+body{
+ background-image: linear-gradient(to right,#01022d,#000);
+    height: 100VH;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.cont{
+    background-image:linear-gradient(to right, #01022DE5 20%,#000000a7),
+    url(allah.jpeg);background-repeat: no-repeat;
+    background-size: cover;
+background-position: center;
+    width: 90%;
+    height: 640PX;
+
+}
+
+
+
+.cont:hover{
+ background-image:linear-gradient(to right, #01022DE5 20%,transparent),
+    url(allah.jpeg);background-repeat: no-repeat;
+    background-size: cover;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+
+}
+.DFG{
+font-size: 30px;
+}
+UL{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+UL A{
+    border-bottom:2PX solid transparent ;
+}
+UL A:hover{
+    border-bottom-color:white ;
+
+}
+
+IMG{
+    
+  
+    margin-top: 150PX;
+   border: SOLID yellow 5PX;
+    width: 100PX;
+    height: 100PX;
+    border-radius: 50%;
+}
+h2{
+    COLOR:yellow;
+}
+EM{
+    color: white;
+    font-size: 15PX;
+    letter-spacing: 2PX;
+    width: 350PX;
+    padding: 20PX;
+}
+.haha{
+width: 50%;
+
+}
+SPAN{
+    color: YELLOW;
+}
+ .haha Button{
+    font-size: 15PX;
+    padding: 4PX;
+    border-radius: 80PX;
+    border: 2PX SOLID transparent;
+    cursor: pointer;
+ }
+ .haha button:hover{
+    background-color: transparent;
+    border-color: white;
+    color: yellow;
+ }
+.cont{
+    background-image:linear-gradient(to right, #01022DE5 20%,#000000a7),
+    url(IN.jpg);background-repeat: no-repeat;
+    background-size: cover;
+background-position: center;
+    width: 90%;
+    height: 640PX;
+
+}
+    
+
+    
